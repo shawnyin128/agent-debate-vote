@@ -1,10 +1,3 @@
-"""Concrete Dataset adapters for code + math benchmarks.
-
-LiveCodeBench: contest-date filtered (>= 2024-08), cap 80.
-HumanEval+: prefers evalplus for canonical test suite.
-AIMEMultiYear: custom JSON loader, year-stratified 30/30/20 with seed 42.
-GSM8K: thin wrapper around codes.dataset.load_gsm8k.
-"""
 from __future__ import annotations
 
 import json

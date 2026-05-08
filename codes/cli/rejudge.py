@@ -1,19 +1,3 @@
-"""Re-judge an existing code-cell artifact directory in place.
-
-Use case: a cell ran end-to-end but the dataset loader was buggy at
-the time (e.g. LiveCodeBench hidden_tests were empty), so every
-question got correct=False with hidden_pass=hidden_total=0. Now that
-the loader is fixed, we want to re-grade the existing
-sa.json/voting.json/debate.json final_answer fields against the
-correct hidden_tests WITHOUT re-running the LLM.
-
-Usage:
-    python -m codes.cli.rejudge --cell-dir artifacts/grid/<cell>
-    python -m codes.cli.rejudge --cell-dir <a> --cell-dir <b>
-
-Only code cells are supported (livecodebench, humaneval_plus); math
-cells are graded by string match and don't need a judge.
-"""
 from __future__ import annotations
 
 import argparse

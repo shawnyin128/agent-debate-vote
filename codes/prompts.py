@@ -1,19 +1,3 @@
-"""Prompt-variant registry for the prompt-robustness sub-grid (spec §4.5).
-
-Three variants of the 3-agent debate role triplet:
-  - cooperative:        re-export of the existing solver/skeptic/synthesizer
-                        prompts (RQ0 baseline; main grid uses this).
-  - adversarial-strict: same role triplet, with stricter obligations on
-                        the skeptic (must produce a concrete disagreement)
-                        and synthesizer (must enumerate disagreement points
-                        before resolving).
-  - symmetric:          three identical SOLVER_PROMPT instances, no role
-                        differentiation. The "diversity comes only from
-                        sampling noise" baseline.
-
-Voting and SA always use SOLVER_PROMPT regardless of variant — the variant
-only changes what the 3 debate agents see.
-"""
 from __future__ import annotations
 
 from codes.agents import (

@@ -1,17 +1,3 @@
-"""Claim-extraction spot check scaffold.
-
-Samples K dialogues (seeded) that already have matching claim artifacts
-and writes:
-
-  * ``artifacts/spot_check.csv`` — one row per claim with blank
-    ``manual_pass`` and ``notes`` columns for the human reviewer.
-  * ``artifacts/spot_check_notes.md`` — a companion that prints each
-    sampled dialogue side-by-side with its claims for faster reading.
-
-Usage (typically invoked via ``make spot-check``)::
-
-    python -m codes.cli.spot_check --k 10
-"""
 from __future__ import annotations
 
 import argparse

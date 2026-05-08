@@ -1,12 +1,3 @@
-"""Re-parse existing pilot + dialogue artifacts in place.
-
-Use case: parser bug fix (see ``fix-answer-parser-for-qwen-literal-N``)
-where ``final_answer`` fields were computed by an older regex. This
-CLI walks the artifact tree, reruns ``parse_answer`` + ``majority_vote``
-on the stored message texts, and rewrites ``final_answer`` /
-``meta.per_agent_final_answers`` atomically. Zero LLM calls — the
-message texts themselves don't change.
-"""
 from __future__ import annotations
 
 import argparse

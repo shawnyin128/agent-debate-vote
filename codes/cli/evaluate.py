@@ -1,11 +1,3 @@
-"""Evaluation sweep CLI — 5 methods × N qids → results.json.
-
-Reads policy from ``artifacts/compression/policy.json`` (default path;
-override with ``--policy-path``) for the ``ours`` mode; uses canonical
-defaults for b1/b2/b3/b5. Writes ``artifacts/evaluation/results.json``
-with per-question rows, per-method aggregates, and sanity invariant
-violations.
-"""
 from __future__ import annotations
 
 import argparse

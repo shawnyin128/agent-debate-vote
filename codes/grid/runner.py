@@ -1,9 +1,3 @@
-"""Per-condition runners (SA / voting / debate) for math and code cells.
-
-Each runner takes one Question (math) or CodeQuestion (code) and produces
-one QuestionResult with correct + token totals. The orchestrator
-aggregates these into a ConditionRecord per cell.
-"""
 from __future__ import annotations
 
 import re

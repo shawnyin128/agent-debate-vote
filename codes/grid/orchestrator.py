@@ -1,19 +1,3 @@
-"""Per-cell driver for the phase-mapping grid.
-
-Sequence per cell:
-  1. Load Dataset.load(); cap to n_questions.
-  2. Resume check: load sa.json/debate.json from disk if present.
-  3. Run SA per question; write sa.json.
-  4. Run debate per question; write debate.json.
-  5. Calibrate N from first-10 of (sa, debate) total_tokens; write
-     sc_calibration.json.
-  6. Run voting with calibrated N; write voting.json.
-  7. Compute CellSummary; write summary.json.
-
-Math cells: judge=None. Code cells: judge required (default
-SubprocessJudge); per-question correctness goes through the judge
-and clustering uses public tests.
-"""
 from __future__ import annotations
 
 import dataclasses

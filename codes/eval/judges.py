@@ -1,13 +1,3 @@
-"""Concrete Judge implementations.
-
-SubprocessJudge: standalone, no third-party deps. Used by unit tests
-and as a portable fallback. Each test is run in a fresh `python -c`
-subprocess with timeout, isolated tmpdir, no shell.
-
-EvalscopeJudge: wraps evalscope's code-execution harness for
-production runs. Lazy-imports evalscope; raises with a clear message
-if not installed.
-"""
 from __future__ import annotations
 
 import os

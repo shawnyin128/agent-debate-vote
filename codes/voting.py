@@ -1,13 +1,3 @@
-"""Token-matched majority-voting (self-consistency) baseline (spec §5.3).
-
-calibrate_n() picks the per-cell N that gives total-token parity with
-3x3 debate, with a floor of N=3 to keep voting semantics meaningful.
-run_voting() executes N independent SA samples on a question and
-majority-votes the parsed answers.
-
-Both functions are pure (no filesystem). The thinking-axis-grid CLI
-serializes CalibrationResult to artifacts/sc_calibration_{cell}.json.
-"""
 from __future__ import annotations
 
 import math

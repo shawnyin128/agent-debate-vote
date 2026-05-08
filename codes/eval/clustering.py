@@ -1,16 +1,3 @@
-"""Functional clustering of code samples (spec §5.4).
-
-Each sample is run against `public_tests` via the supplied Judge;
-the resulting JudgeResult.signature (tuple of bool) is the clustering
-key. Samples sharing an exact signature go into one cluster. The
-representative for the largest cluster is returned; ties are broken
-by smallest-lex signature (False<True; deterministic per spec).
-
-Used by:
-  - the voting baseline (cluster N independent samples, pick
-    representative, evaluate against hidden tests)
-  - debate aggregation for code (cluster the round-N code samples)
-"""
 from __future__ import annotations
 
 from dataclasses import dataclass, field

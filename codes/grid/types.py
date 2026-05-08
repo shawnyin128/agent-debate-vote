@@ -1,8 +1,3 @@
-"""On-disk schema for one phase-mapping grid cell.
-
-Naming: cell_dir = "{model_slug}__{dataset_name}__t{thinking_int}"
-where model_slug is HF id with "/" -> "__" (matches Config.model_slug).
-"""
 from __future__ import annotations
 
 import dataclasses

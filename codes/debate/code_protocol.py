@@ -1,13 +1,3 @@
-"""Code-domain debate protocol (spec §4.3b).
-
-Three roles — proposer, reviewer, integrator — produce a uniform
-"## Notes / ## Code" message schema each round. Aggregation happens
-later via functional clustering on the round-3 code blocks.
-
-Thinking traces are NOT part of the visible message — each agent's
-internal reasoning stays private; only the (Notes, Code) pair is
-broadcast to the next round.
-"""
 from __future__ import annotations
 
 import re

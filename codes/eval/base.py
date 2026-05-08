@@ -1,10 +1,3 @@
-"""Eval framework Protocols + shared dataclasses.
-
-Datasets produce questions (math) or code-questions (code). Judges
-take a generated solution and a list of test cases and return a
-JudgeResult whose .signature property is what functional clustering
-keys on (spec §5.4).
-"""
 from __future__ import annotations
 
 from dataclasses import dataclass, field

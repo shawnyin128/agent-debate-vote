@@ -1,14 +1,3 @@
-"""CLI to run one or more (model, dataset, thinking) cells.
-
-Cell spec format: "model_family:dataset_name:thinking_int"
-e.g. "qwen3:gsm8k:0", "gpt-oss:livecodebench:1".
-
-Usage on HPC (after vLLM serve is up at $AGENTDIET_BASE_URL):
-    python -m codes.cli.grid --pilot
-    python -m codes.cli.grid --cell qwen3:gsm8k:0
-    python -m codes.cli.grid --all-thinking-off
-    python -m codes.cli.grid --all-thinking-on --force
-"""
 from __future__ import annotations
 
 import argparse

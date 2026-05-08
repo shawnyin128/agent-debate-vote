@@ -1,19 +1,3 @@
-"""Evaluation sweep: 5 methods × N questions × (accuracy, tokens, acc_per_1k).
-
-One synthesizer-style replay per (qid, method) pair. Keeps the history
-quality signal isolated from 3-agent majority-vote variance.
-
-Token counting uses a simple char/4 heuristic (``TOKENS_PER_CHAR=0.25``).
-This is approximate and intentionally monotone in prompt length — good
-enough for the relative invariants (``tokens_b1 >= tokens_b3 >= tokens_ours``)
-without taking on a model-specific tokenizer dependency.
-
-Sanity invariants (asserted as warnings, not raises; spec §9.3):
-  - ``acc(b1) >= acc(b2)``
-  - ``acc(ours) >= acc(b5)``
-  - ``tokens(b1) >= tokens(b3)``
-  - ``tokens(b1) >= tokens(ours)``
-"""
 from __future__ import annotations
 
 from typing import Any, Literal, Optional
